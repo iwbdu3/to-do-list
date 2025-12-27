@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- profile -->
+        <seciton class="profile">
+            <h2>Muhammad Arrifat Dhivanagara</h2>
+            <h2>Project Manager</h2>
+        </seciton>
+
+        <!-- form todo section -->
+        <section class="form-todo">
+            <!-- btn form -->
+            <button id="openTodoForm" class="fab">+</button>
+
+            <!-- form -->
+            <div id="todoModal" class="modal hidden">
+                <div class="modal-content">
+                    <h3 class="modal-title">Tambah Tugas</h3>
+
+                    <textarea id="todoInput" placeholder="Tulis tugas..."></textarea>
+
+                    <select id="prioritySelect" class="priority-select">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <div class="modal-actions">
+                        <button id="submitTodo" class="btn-submit">Submit</button>
+                        <button id="closeTodoForm" class="secondary btn-cancel">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- todo interface -->
+        <section class="todo">
+            <div class="todo-title">
+                <h2 class="section-title">TODO</h2>
+    
+                <!-- delete all btn -->
+                <button id="deleteAllBtn" class="delete-btn">Delete All</button>
+            </div>
+
+
+            <div class="todo-interface">
+                <div class="priority priority-high">
+                    <h3 class="priority-title">High Priority</h3>
+                    <div id="highList"></div>
+
+                </div>
+
+                <div class="priority priority-medium">
+                    <h3 class="priority-title">Medium Priority</h3>
+                    <div id="mediumList"></div>
+                </div>
+
+                <div class="priority priority-low">
+                    <h3 class="priority-title">Low Priority</h3>
+                    <div id="lowList"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- done interface -->
+        <section class="done">
+            <h2 class="section-title">DONE</h2>
+            <div id="doneList"></div>
+        </section>
+    </div>
+
+
+    <!-- js -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
